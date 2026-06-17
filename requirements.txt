@@ -1,0 +1,9 @@
+torch
+torchvision
+opencv-python
+segmentation-models-pytorch
+albumentations
+streamlit
+numpy
+matplotlib
+Pillow
